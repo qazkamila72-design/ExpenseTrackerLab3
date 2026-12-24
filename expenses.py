@@ -1,6 +1,6 @@
 ﻿def create_expense(category, date, amount):
     if amount < 0 or amount == 0:
-        raise ValueError("Қате: теріс немесе нөлдік шығын сомасы қабылданбайды")
+       raise ValueError("Қате: сома оң сан болуы керек")
     return {
         "category": category,
         "date": date,
