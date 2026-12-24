@@ -1,4 +1,6 @@
 ﻿def create_expense(category, date, amount):
+    if amount <= 0:
+        raise ValueError("Сома нөлден үлкен болуы керек")
     return {
         "category": category,
         "date": date,
